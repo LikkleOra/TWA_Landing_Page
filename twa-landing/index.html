@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Weight Loss Masterclass — Trained With Andre</title>
+  <meta name="description" content="Join Andre's free live webinar and learn the exact system to lose 4–6kg in 6 weeks. Johannesburg's most accountable training programme." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #C9A84C;
+      --gold-deep: #9A7A30;
+      --gold-light: #E8D4A0;
+      --bg: #0C0B09;
+      --bg-mid: #141210;
+      --bg-card: #1A1712;
+      --bg-card2: #201D18;
+      --text: #F5F0E8;
+      --text-muted: #9A8E7E;
+      --text-dim: #6A5E50;
+      --border: #2A2318;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .serif { font-family: 'Cormorant Garamond', serif; }
+
+    /* ── UTILITY ── */
+    .gold { color: var(--gold); }
+    .muted { color: var(--text-muted); }
+    .container { width: 100%; max-width: 680px; margin: 0 auto; padding: 0 24px; }
+    .container-wide { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(12, 11, 9, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-brand { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--gold); letter-spacing: 0.05em; }
+    .nav-cta {
+      background: var(--gold); color: var(--bg);
+      padding: 10px 20px; border-radius: 8px;
+      font-size: 13px; font-weight: 700; text-decoration: none;
+      letter-spacing: 0.03em; text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold-light); }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 80px 0 60px;
+      text-align: center;
+      background: linear-gradient(180deg, #0C0B09 0%, #111009 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+      width: 600px; height: 400px;
+      background: radial-gradient(ellipse, rgba(201,168,76,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.25);
+      color: var(--gold); padding: 8px 16px; border-radius: 100px;
+      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    .hero-badge span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); display: inline-block; animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 7vw, 60px);
+      font-weight: 700; line-height: 1.1;
+      color: var(--text); margin-bottom: 20px;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+
+    .hero-sub {
+      font-size: 17px; color: var(--text-muted); max-width: 520px; margin: 0 auto 40px;
+      font-weight: 400; line-height: 1.7;
+    }
+
+    /* ── FORM CARD (Hero) ── */
+    .form-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      max-width: 480px; margin: 0 auto;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4);
+    }
+    .form-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px; font-weight: 700;
+      color: var(--text); margin-bottom: 6px;
+    }
+    .form-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 24px; }
+
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px; }
+    .form-group input {
+      width: 100%; padding: 14px 16px;
+      background: var(--bg-mid); border: 1px solid var(--border);
+      border-radius: 10px; color: var(--text);
+      font-size: 15px; font-family: 'Inter', sans-serif;
+      outline: none; transition: border-color 0.2s;
+    }
+    .form-group input:focus { border-color: var(--gold); }
+    .form-group input::placeholder { color: var(--text-dim); }
+
+    .btn-primary {
+      width: 100%; padding: 16px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--bg); border: none; border-radius: 12px;
+      font-size: 15px; font-weight: 700; font-family: 'Inter', sans-serif;
+      cursor: pointer; letter-spacing: 0.03em;
+      transition: opacity 0.2s, transform 0.1s;
+      margin-top: 8px;
+    }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-primary:active { transform: scale(0.99); }
+
+    .form-note { font-size: 12px; color: var(--text-dim); text-align: center; margin-top: 12px; }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 24px;
+    }
+    .trust-bar-inner {
+      display: flex; justify-content: center; align-items: center;
+      gap: 40px; flex-wrap: wrap;
+    }
+    .trust-item { text-align: center; }
+    .trust-item .number { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--gold); line-height: 1; }
+    .trust-item .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 4px; }
+
+    /* ── SECTION ── */
+    section { padding: 72px 0; }
+    .section-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 5vw, 44px); font-weight: 700; line-height: 1.15; margin-bottom: 16px; }
+    .section-body { font-size: 16px; color: var(--text-muted); line-height: 1.75; margin-bottom: 24px; }
+
+    /* ── WHAT YOU'LL LEARN ── */
+    .learn-grid { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+    .learn-item {
+      display: flex; gap: 20px; align-items: flex-start;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+    }
+    .learn-num {
+      min-width: 40px; height: 40px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; font-weight: 700; color: var(--bg);
+      font-family: 'Cormorant Garamond', serif;
+    }
+    .learn-item h4 { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+    .learn-item p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+    /* ── TRUTH SECTION ── */
+    .truth-section { background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .truth-block {
+      background: var(--bg-card2); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px; margin-bottom: 16px;
+    }
+    .truth-block h4 { font-size: 17px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+    .truth-block p { font-size: 15px; color: var(--text-muted); line-height: 1.7; }
+
+    /* ── WHAT HAPPENS ON THE CALL ── */
+    .steps { display: flex; flex-direction: column; gap: 0; margin-top: 40px; }
+    .step { display: flex; gap: 20px; }
+    .step-left { display: flex; flex-direction: column; align-items: center; }
+    .step-dot { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, var(--gold), var(--gold-deep)); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: var(--bg); flex-shrink: 0; }
+    .step-line { width: 2px; flex: 1; background: var(--border); margin: 4px 0; min-height: 32px; }
+    .step:last-child .step-line { display: none; }
+    .step-content { padding-bottom: 32px; }
+    .step-content h4 { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+    .step-content p { font-size: 14px; color: var(--text-muted); line-height: 1.65; }
+    .step-time { display: inline-block; font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 0.06em; background: rgba(201,168,76,0.1); border-radius: 4px; padding: 2px 8px; margin-bottom: 8px; }
+
+    /* ── VIDEO SECTION ── */
+    .video-section { background: var(--bg); padding: 72px 0; }
+    .video-wrap {
+      position: relative; width: 100%; border-radius: 20px; overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      aspect-ratio: 16/9;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.5);
+    }
+    .video-wrap iframe {
+      position: absolute; top: 0; left: 0;
+      width: 100%; height: 100%; border: none;
+    }
+    .video-placeholder {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(160deg, #141210 0%, #0C0B09 100%);
+    }
+    .play-btn {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px; cursor: pointer;
+      box-shadow: 0 0 40px rgba(201,168,76,0.3);
+    }
+    .play-btn::after { content: '▶'; font-size: 24px; color: var(--bg); margin-left: 4px; }
+    .video-placeholder p { font-size: 14px; color: var(--text-muted); }
+    .video-caption { text-align: center; margin-top: 20px; font-size: 14px; color: var(--text-muted); font-style: italic; }
+
+    /* ── ANDRE SECTION ── */
+    .andre-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 36px;
+      display: flex; gap: 28px; align-items: flex-start;
+    }
+    .andre-avatar {
+      width: 80px; height: 80px; border-radius: 16px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--bg);
+      overflow: hidden;
+    }
+    .andre-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
+    .andre-card h3 { font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+    .andre-card .title { font-size: 13px; color: var(--gold); margin-bottom: 12px; letter-spacing: 0.03em; }
+    .andre-card p { font-size: 15px; color: var(--text-muted); line-height: 1.7; }
+
+    /* ── GUARANTEE ── */
+    .guarantee {
+      background: rgba(201,168,76,0.06); border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 20px; padding: 36px; text-align: center;
+    }
+    .guarantee-icon { font-size: 40px; margin-bottom: 16px; }
+    .guarantee h3 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--gold); margin-bottom: 12px; }
+    .guarantee p { font-size: 15px; color: var(--text-muted); line-height: 1.75; max-width: 480px; margin: 0 auto; }
+
+    /* ── FAQ ── */
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-q { padding: 20px 0; font-size: 15px; font-weight: 600; color: var(--text); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q::after { content: '+'; color: var(--gold); font-size: 20px; font-weight: 300; }
+    .faq-a { font-size: 14px; color: var(--text-muted); line-height: 1.7; padding-bottom: 20px; display: none; }
+    .faq-item.open .faq-q::after { content: '−'; }
+    .faq-item.open .faq-a { display: block; }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      background: linear-gradient(160deg, #111009 0%, #0C0B09 100%);
+      border-top: 1px solid var(--border);
+      padding: 80px 0; text-align: center;
+    }
+    .final-cta h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 6vw, 50px); font-weight: 700; margin-bottom: 16px; }
+    .final-cta p { font-size: 16px; color: var(--text-muted); max-width: 460px; margin: 0 auto 40px; line-height: 1.7; }
+
+    /* ── SUCCESS STATE ── */
+    .success-msg {
+      display: none; text-align: center; padding: 24px;
+    }
+    .success-msg .checkmark { font-size: 48px; margin-bottom: 16px; }
+    .success-msg h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; color: var(--gold); margin-bottom: 8px; }
+    .success-msg p { font-size: 14px; color: var(--text-muted); }
+
+    /* ── FOOTER ── */
+    footer { padding: 24px; text-align: center; border-top: 1px solid var(--border); }
+    footer p { font-size: 12px; color: var(--text-dim); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .form-card { padding: 28px 20px; }
+      .andre-card { flex-direction: column; }
+      .trust-bar-inner { gap: 24px; }
+      nav { padding: 12px 20px; }
+      .nav-brand { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">TWA</div>
+  <a href="#signup" class="nav-cta">Reserve My Spot</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">
+      <span></span> Free Live Webinar — Limited Spots
+    </div>
+
+    <h1>
+      Learn Exactly How to<br>
+      <em>Lose Weight for Real</em><br>
+      This Time
+    </h1>
+
+    <p class="hero-sub">
+      Join Andre live and walk away knowing your exact calorie target, why you've been struggling, and the system that fixes it — for free.
+    </p>
+
+    <!-- HERO FORM -->
+    <div class="form-card" id="signup">
+      <h3>Save Your Free Spot</h3>
+      <p>We send the webinar link to your WhatsApp before the session.</p>
+
+      <form name="webinar-signup" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" id="signupForm">
+        <input type="hidden" name="form-name" value="webinar-signup" />
+        <p style="display:none"><input name="bot-field" /></p>
+
+        <div class="form-group">
+          <label>Your First Name</label>
+          <input type="text" name="name" placeholder="e.g. Nomsa" required />
+        </div>
+
+        <div class="form-group">
+          <label>WhatsApp Number</label>
+          <input type="tel" name="whatsapp" placeholder="e.g. 083 123 4567" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address (optional)</label>
+          <input type="email" name="email" placeholder="your@email.com" />
+        </div>
+
+        <button type="submit" class="btn-primary">Reserve My Free Spot →</button>
+        <p class="form-note">🔒 No spam. Just the webinar link and a reminder. That's it.</p>
+      </form>
+
+      <div class="success-msg" id="successMsg">
+        <div class="checkmark">✅</div>
+        <h3>You're in.</h3>
+        <p>We'll send your webinar link to your WhatsApp before the session. See you there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <div class="number">4–6kg</div>
+      <div class="label">Average lost in 6 weeks</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">100%</div>
+      <div class="label">Free to attend</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">60 min</div>
+      <div class="label">Live session</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">JHB</div>
+      <div class="label">Based in Johannesburg</div>
+    </div>
+  </div>
+</div>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <div class="container-wide">
+    <div style="text-align:center; margin-bottom: 32px;">
+      <div class="section-label">See It In Action</div>
+      <h2 class="section-title">Andre In the Gym with His Clients</h2>
+    </div>
+
+    <div class="video-wrap">
+      <!--
+        TO ADD A YOUTUBE VIDEO:
+        Replace the placeholder div below with:
+        <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen></iframe>
+
+        TO ADD A TIKTOK/INSTAGRAM VIDEO:
+        Upload the video to YouTube first (unlisted is fine), then use the YouTube embed above.
+
+        TO ADD A RAW VIDEO FILE:
+        <video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;">
+          <source src="andre-training.mp4" type="video/mp4">
+        </video>
+      -->
+      <div class="video-placeholder">
+        <div class="play-btn"></div>
+        <p>Video coming soon — Andre in the gym</p>
+      </div>
+    </div>
+
+    <p class="video-caption">Andre training clients in Johannesburg — 3 sessions a week, Mon / Wed / Fri</p>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL LEARN -->
+<section>
+  <div class="container">
+    <div class="section-label">What You'll Learn</div>
+    <h2 class="section-title">Walk Away With a Real Plan — Not Just Motivation</h2>
+    <p class="section-body">This isn't a hype session. Andre will teach you the actual mechanics of weight loss live on the call. You will leave with a number, a plan, and the truth about why it hasn't worked before.</p>
+
+    <div class="learn-grid">
+      <div class="learn-item">
+        <div class="learn-num">1</div>
+        <div>
+          <h4>Your Exact Daily Calorie Target</h4>
+          <p>We use the Harris-Benedict formula to calculate exactly how many calories your body needs — live on the call, together. You'll know your maintenance number, your deficit, and how much weight that means you can lose per week. No guessing.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">2</div>
+        <div>
+          <h4>Why You Keep Falling Off — and How to Fix It</h4>
+          <p>Most people who struggle with weight loss aren't lazy. They're eating wrong and they're alone in it. Andre explains exactly why knowledge isn't enough — and what the missing piece actually is.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">3</div>
+        <div>
+          <h4>How Training Changes the Game (Even for Weight Loss)</h4>
+          <p>80% of weight loss is what you eat. But training builds muscle — and muscle raises your maintenance, meaning you can eat more and still lose weight. Andre breaks this down simply so it actually makes sense.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">4</div>
+        <div>
+          <h4>The Full System — Eating, Accountability, and Results</h4>
+          <p>You'll see how the programme works, how clients are tracked, and what real accountability looks like when someone is actually checking your meals and pushing you to stay on track.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUTH SECTION -->
+<section class="truth-section">
+  <div class="container">
+    <div class="section-label">The Hard Truth</div>
+    <h2 class="section-title">You Already Know What to Do. So Why Isn't It Working?</h2>
+    <p class="section-body">This is the question Andre gets asked more than any other. And the answer is almost always the same.</p>
+
+    <div class="truth-block">
+      <h4>You don't have the right information.</h4>
+      <p>Most people have no idea how many calories they actually need. They eat "healthy" but eat too much, or eat too little and crash. Without a real number, you're guessing every single day.</p>
+    </div>
+
+    <div class="truth-block">
+      <h4>You're doing it alone.</h4>
+      <p>You go home and everyone's eating crisps. You go to the braai and the whole vibe is food and drinks. You don't have anyone around you doing the same thing, holding you to the same standard. You are who you surround yourself with — and right now, that's working against you.</p>
+    </div>
+
+    <div class="truth-block">
+      <h4>Nobody's watching.</h4>
+      <p>When no one checks whether you logged your meals, whether you did your session, whether you're actually on track — it's too easy to quietly slip. Accountability isn't just nice to have. It's the whole thing.</p>
+    </div>
+
+    <p class="section-body" style="margin-top: 32px;">The webinar addresses all three. You'll leave with the number, the knowledge, and a clear picture of what a real support system looks like.</p>
+  </div>
+</section>
+
+<!-- WHAT HAPPENS ON THE CALL -->
+<section>
+  <div class="container">
+    <div class="section-label">The Session</div>
+    <h2 class="section-title">Here's Exactly What Happens on the Call</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-left">
+          <div class="step-dot">1</div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-content">
+          <span class="step-time">0:00 – 12:00</span>
+          <h4>We Calculate Your Calories Live</h4>
+          <p>Andre walks everyone through the Harris-Benedict formula together. You put in your numbers — age, weight, height, activity level — and you get your exact daily calorie target. Everyone drops their number in the chat. You'll finally have a real figure to work with.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-left">
+          <div class="step-dot">2</div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-content">
+          <span class="step-time">12:00 – 22:00</span>
+          <h4>Andre Teaches You How Weight Loss Actually Works</h4>
+          <p>How food works. What a calorie deficit actually does. How much weight you gain from eating 500 extra calories a day. Why training matters even when weight loss is mostly about food. Straightforward, clear, no fluff.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-left">
+          <div class="step-dot">3</div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-content">
+          <span class="step-time">22:00 – 30:00</span>
+          <h4>The Accountability Problem — and the Solution</h4>
+          <p>Andre explains why most people fail — not because they're weak, but because they have no system and no one around them doing the same thing. Then he shows you what real accountability looks like inside the programme.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-left">
+          <div class="step-dot">4</div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-content">
+          <span class="step-time">30:00 – 45:00</span>
+          <h4>The Offer + Q&A</h4>
+          <p>Andre presents the 6-Week Body Reset — what's included, what it costs, and the performance guarantee. Then he opens it up for questions. If you want in, the payment link goes live in the chat. Limited spots.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANDRE -->
+<section style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="container">
+    <div class="section-label">Your Host</div>
+    <h2 class="section-title" style="margin-bottom: 32px;">Meet Andre</h2>
+
+    <div class="andre-card">
+      <div class="andre-avatar">
+        <!--
+          TO ADD ANDRE'S PHOTO:
+          Replace the "A" text below with:
+          <img src="andre.jpg" alt="Andre" />
+          and place andre.jpg in the same folder as index.html
+        -->
+        A
+      </div>
+      <div>
+        <h3>Andre</h3>
+        <div class="title">BSc Sports Science · Certified Personal Trainer · Pilates, Kettlebell & TRX Instructor</div>
+        <p>Andre holds a Sports Science degree and is a certified Personal Trainer, Pilates Instructor, Kettlebell Instructor, and TRX Instructor based in Johannesburg. He doesn't do motivation posters and vague advice. He sets your calorie target, checks your meals, runs your sessions, and holds you accountable every single week. His programme has a money-back guarantee because he's confident the system works — when clients follow it.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;">
+          <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;">BSc Sports Science</span>
+          <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;">Personal Trainer</span>
+          <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;">Pilates Instructor</span>
+          <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;">Kettlebell Instructor</span>
+          <span style="background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:4px 12px;border-radius:100px;font-size:12px;font-weight:600;">TRX Instructor</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section>
+  <div class="container">
+    <div class="guarantee">
+      <div class="guarantee-icon">🛡️</div>
+      <h3>The Performance Guarantee</h3>
+      <p>If you join the 6-Week Body Reset, attend your sessions, log your meals, and submit your weekly check-ins — and you still don't hit your goal, Andre coaches you another full 6 weeks for free. Not a discount. Not a credit. Six more weeks. That's how confident he is in the system.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="container">
+    <div class="section-label">Questions</div>
+    <h2 class="section-title" style="margin-bottom: 40px;">Common Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">Is the webinar really free?</div>
+      <div class="faq-a">Yes. The webinar costs nothing. You show up, learn, and get real value. At the end Andre will present the paid programme, but attending the webinar is completely free.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do I need to be fit to join?</div>
+      <div class="faq-a">Not at all. The webinar is for anyone who wants to understand how weight loss actually works. The programme itself is designed to meet you exactly where you are — beginners included.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What if I can't make the in-person sessions?</div>
+      <div class="faq-a">There is an online option available at a reduced rate — same accountability system, same app, same weekly check-ins, Zoom sessions instead of in-person. Andre will cover this at the end of the webinar.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Where are the in-person sessions?</div>
+      <div class="faq-a">The in-person training sessions are based in Johannesburg. Exact location details are shared with confirmed clients after sign-up.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How many spots are available?</div>
+      <div class="faq-a">Each intake is capped at 12–14 people so Andre can check every client's meals and results personally. Once spots are gone, they're gone until the next intake.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What do I need for the webinar?</div>
+      <div class="faq-a">Just your phone or laptop and your current weight. Andre will walk you through everything else live on the call. No preparation needed.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="final-cta">
+  <div class="container">
+    <h2>Ready to Actually <em class="serif" style="font-style:italic; color: var(--gold);">Do This?</em></h2>
+    <p>Save your free spot now. We'll send the webinar link straight to your WhatsApp before the session.</p>
+
+    <div class="form-card" style="text-align: left;">
+      <h3>Save Your Free Spot</h3>
+      <p>Limited spaces. We'll confirm you via WhatsApp.</p>
+
+      <form name="webinar-signup-footer" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" id="footerForm">
+        <input type="hidden" name="form-name" value="webinar-signup-footer" />
+        <p style="display:none"><input name="bot-field" /></p>
+
+        <div class="form-group">
+          <label>Your First Name</label>
+          <input type="text" name="name" placeholder="e.g. Nomsa" required />
+        </div>
+
+        <div class="form-group">
+          <label>WhatsApp Number</label>
+          <input type="tel" name="whatsapp" placeholder="e.g. 083 123 4567" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address (optional)</label>
+          <input type="email" name="email" placeholder="your@email.com" />
+        </div>
+
+        <button type="submit" class="btn-primary">Reserve My Free Spot →</button>
+        <p class="form-note">🔒 No spam. Just the webinar link. That's it.</p>
+      </form>
+
+      <div class="success-msg" id="footerSuccessMsg">
+        <div class="checkmark">✅</div>
+        <h3>You're in.</h3>
+        <p>We'll send your webinar link to your WhatsApp before the session. See you there.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Trained With Andre · Johannesburg, South Africa · <a href="https://trainwithandre.netlify.app" style="color: var(--gold); text-decoration: none;">trainwithandre.netlify.app</a></p>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.querySelector('.faq-q').addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Form submissions
+  function handleForm(formId, successId) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      btn.textContent = 'Saving your spot...';
+      btn.disabled = true;
+
+      try {
+        const data = new FormData(form);
+        await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(data).toString()
+        });
+        form.style.display = 'none';
+        document.getElementById(successId).style.display = 'block';
+      } catch {
+        btn.textContent = 'Reserve My Free Spot →';
+        btn.disabled = false;
+        alert('Something went wrong. Please try again.');
+      }
+    });
+  }
+
+  handleForm('signupForm', 'successMsg');
+  handleForm('footerForm', 'footerSuccessMsg');
+</script>
+
+</body>
+</html>
